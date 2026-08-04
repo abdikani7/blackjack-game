@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b5e2c;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.table {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 20px;
+}
+
+.hand-section {
+  background-color: #0d7a38;
+  padding: 20px 30px;
+  border-radius: 12px;
+  min-width: 200px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cards {
+  font-size: 28px;
+  letter-spacing: 4px;
+  min-height: 40px;
+}
+
+#message-el {
+  font-size: 22px;
+  min-height: 30px;
+  color: #ffd700;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#stand-btn {
+  background-color: #d9534f;
+}
+
+#stand-btn:hover {
+  background-color: #c9302c;
+}
+
+#deal-btn {
+  background-color: #337ab7;
+}
+
+#deal-btn:hover {
+  background-color: #286090;
+}
